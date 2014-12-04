@@ -34,7 +34,7 @@ Example
 ### Validate VIOs 'Adapter ID'
 On the VIOs Profile (Configuration > Manager Profiles > Virtual Adapters) check de largest Adapter ID.
 
-**How the Virtual Adapters in VIO are created:**
+**How the Virtual Adapters in VIO are created by the Power Adm:**
 
 The rule is:
 - 1+'LPAR ID' to first virtual SCSI on Primary VIO
