@@ -24,11 +24,11 @@ If you have various frames on your HMC select the host.
 If the LPAR needs an vSCSI, say yes (y) -- two adapter, one by VIO.
 ![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-vscsi.png)
 
-**not tested yet** you can add an disk from a Shared Storage Pool, select Storage Pool..
+[ **not tested yet** ] you can add an disk from a Shared Storage Pool, select Storage Pool..
 ![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-vscsi-disk.png)
 
 Add up to three Ethernets, select the Virtual Switch and enter the VLAN ID.
-![Main Menu](http://kairo.freeshell.org/poweradm/network.png)
+![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-network.png)
 
 Add Virtual Fiber Channel (NPIV/HBA), select eh physical path to vfcmap -- two adapters by VIO
 ![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-npiv.png)
