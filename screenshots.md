@@ -16,27 +16,31 @@ Select the options:
 Make ease LPAR configuration without maximum, minimum, calcuting etc. Peoples without expertise in HMC ou Power can do it. 
 
 Default calculations is configurable on [config.py](https://github.com/kairoaraujo/PowerAdm/blob/master/poweradm/config.py)
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-lparconf.png)
+![LPAR Configuration](http://kairo.freeshell.org/poweradm/poweradm-lparconf.png)
 
 If you have various frames on your HMC select the host.
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-selectframe.png)
+![Select the Frame](http://kairo.freeshell.org/poweradm/poweradm-selectframe.png)
 
 If the LPAR needs an vSCSI, say yes (y) -- two adapter, one by VIO.
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-vscsi.png)
+![Add vSCSI](http://kairo.freeshell.org/poweradm/poweradm-vscsi.png)
 
-[ **not tested yet** ] you can add an disk from a Shared Storage Pool, select Storage Pool..
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-vscsi-disk.png)
+[ **not tested yet** ] you can add a disk from a Shared Storage Pool, select Storage Pool.
+![Add Disk](http://kairo.freeshell.org/poweradm/poweradm-vscsi-disk.png)
 
-Add up to three Ethernets, select the Virtual Switch and enter the VLAN ID.
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-network.png)
+Add up to three Ethernets, select Virtual Switch and enter the VLAN ID.
+![Add Network](http://kairo.freeshell.org/poweradm/poweradm-network.png)
 
-Add Virtual Fiber Channel (NPIV/HBA), select eh physical path to vfcmap -- two adapters by VIO
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-npiv.png)
+Add Virtual Fiber Channel (NPIV/HBA), select physical path to vfcmap -- two adapters by VIO
+![Add NPIV](http://kairo.freeshell.org/poweradm/poweradm-npiv.png)
 
 Validate your settings for the LPAR.
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-validation.png)
+![Validation](http://kairo.freeshell.org/poweradm/poweradm-validation.png)
 
 If it's okay, you can run now or save for the future.
-![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-finalquestion.png)
+![Final question](http://kairo.freeshell.org/poweradm/poweradm-finalquestion.png)
 
-Run the creation
+Select yours tickets/change and execute creation
+![Select Ticket](http://kairo.freeshell.org/poweradm/poweradm-selectexe.png)
+
+The creation is automatic
+![Output final](http://kairo.freeshell.org/poweradm/poweradm-creation.png)
