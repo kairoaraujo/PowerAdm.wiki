@@ -11,6 +11,12 @@ You need a *nix with Python >= 2.6 <= 3
 
 To install check the [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
 
+## HMC
+
+Works with HMC v7.
+
+HMC v8 Not tested yeat
+
 ## Environment
 
 ### Maximum number of LPARs
