@@ -23,7 +23,7 @@ Configuration > Manager Profiles > Virtual Adapters check 'Maximum number of Vir
 
 The rule:
 
-In his VIO require the Virtual Adapter Maximum Number is 3+ _"maximum number of LPARs"_ that you calculate the primary VIO and 4+ _"maximum number of LPARs"_ that you calculate the secondary VIO.
+In his VIO require the Virtual Adapter Maximum Number is 3+ _"maximum number of LPARs"_ that you calculate the primary VIO and 4+ "maximum number of LPARs"_ that you calculate the secondary VIO.
 
 Remember the _Maximum number of LPARs_ I determined as 500.
 
@@ -60,7 +60,7 @@ In LPAR configuration is always this:
 - 33 to first virtual Fiber Channel/HBA/NPIV (if added)
 - 34 to second virtual Fiber CHannel/HBA/NPIV (if added)
 
-!!!! It is important to understand this to know how to adjust your environment to support the PowerAdm. !!!!
+**!! It is important to understand this to know how to adjust your environment to support the PowerAdm !!**
 
 **You will need to manually create an LPAR with ID greater than its largest existing 'Adapter ID'.**
 
@@ -102,4 +102,4 @@ It's great! :+1:
 
 ## More help
 
-send me email: kairo [@] kairo . eti .br
+send me email: kairo [@] kairo . eti . br
