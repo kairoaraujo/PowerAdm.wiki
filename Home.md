@@ -96,7 +96,7 @@ Virtual devices:
 - 411 Fiber Channel (Client: 11 / Virtual Client: 34)
 - 412 Fiber Channel (Client: 12 / Virtual Client: 34)
 
-In this example we can easily identify which VIO serves the virtual devices, only looking for the partition ID.
+In this example we can easily identify which VIO serves the virtual devices, by only looking for the partition ID.
 
 Sample: Identifying AIX1 on VIOs
 
