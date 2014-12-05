@@ -22,7 +22,7 @@ Power Adm is a free (BSD License) and simple tool developed in Python to easily 
 	- Make vfcmap automatically
 - Add disk on vSCSI (only if you have Shared Storage Pool)
 - Centralized config (poweradm/config.py)
-- **Organize your IDs!!!** You don't Know are this? Continue reading...
+- **Organize your IDs!!!** Don't you know what is it? Keep reading...
 
 In the future:
 - Deploy SO from the NIM Server
