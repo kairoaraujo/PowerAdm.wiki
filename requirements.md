@@ -58,9 +58,9 @@ LPAR ID = 30
 - 430 to second virtual Fiber Channel (HBA) on Second VIO
 
 In LPAR configuration is always this:
-- 11 to First virtual Ethernet Adapter
-- 12 to Second virtual Ethernet Adapter (if added)
-- 13 to Third virtual Ethernet Adapter (if added)
+- 10 to First virtual Ethernet Adapter
+- 11 to Second virtual Ethernet Adapter (if added)
+- 12 to Third virtual Ethernet Adapter (if added)
 - 21 to First virtual SCSI (if added)
 - 22 to Second virtual SCSI (if added)
 - 33 to first virtual Fiber Channel/HBA/NPIV (if added)
@@ -100,7 +100,7 @@ I need more two virtual Fiber Channel, how to procced?
 2. on the Secound VIO create manually 332
 
 on the LPAR use free IDs: 
-- 14,15,16,17,18 and 19 free to manually use for virtual network
+- 13,15,16,17,18 and 19 free to manually use for virtual network
 - 23..29 free to manually use for virtual scsi adapters
 - 33..39 free to manually use for virtual Fiber CHannel/HBA/NPIV
 
