@@ -7,15 +7,18 @@ Select the options:
 
 2. Execute the LPAR creation (change/ticket) from option 1
 
-3. In the future you can deploy images on LPARs created in option 2
+3. Deploy images on LPARs created in option 2
+
+3. Clear configs used to OS Deploy with NIM Server
 
 4. Quiting from Power Adm
 
+### LPAR Configuration (option 1)
 ![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-main.png)
 
 Make ease LPAR configuration without maximum, minimum, calcuting etc. Peoples without expertise in HMC ou Power can do it. 
 
-Default calculations is configurable on [config.py](https://github.com/kairoaraujo/PowerAdm/blob/master/poweradm/config.py)
+Default calculations is configurable on [config.py](https://github.com/kairoaraujo/PowerAdm/blob/master/poweradm/config.py) and pre configuration to Deploy OS using NIM Server.
 ![LPAR Configuration](http://kairo.freeshell.org/poweradm/poweradm-lparconf.png)
 
 If you have various frames on your HMC select the host.
@@ -39,8 +42,32 @@ Validate your settings for the LPAR.
 If it's okay, you can run now or save for the future.
 ![Final question](http://kairo.freeshell.org/poweradm/poweradm-finalquestion.png)
 
+### Creation LPAR (option 2) from the previous configuration
+
 Select yours tickets/change and execute creation
 ![Select Ticket](http://kairo.freeshell.org/poweradm/poweradm-selectexe.png)
 
 The creation is automatic
 ![Output final](http://kairo.freeshell.org/poweradm/poweradm-creation.png)
+
+### Deploy Operation System using NIM (Option 3) 
+
+Select the Server, Version and NIM Server to use for deploy.
+
+![Select Version and NIM](http://kairo.freeshell.org/poweradm/poweradm-selectdeploy.png)
+
+Check the configuration and start deploy Operation System.
+
+![Check and Deploy OS](http://kairo.freeshell.org/poweradm/poweradm-confirmdeploy.png)
+
+Access the HMC and open Virtual Manu. You can access using the same session.
+
+![Deploy OS](http://kairo.freeshell.org/poweradm/poweradm-deploy.png)
+
+### Clenup Deploy Operaton System configuration
+
+Select executed deploys to remove and confirm. Remove all settings on the NIM Server.
+
+![OS Nim Deploy cleanup](http://kairo.freeshell.org/poweradm/poweradm-rmdeploy.png)
+
+
