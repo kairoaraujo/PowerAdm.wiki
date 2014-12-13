@@ -1,4 +1,4 @@
-# Screen Shots of Power Adm
+# Screenhhots of Power Adm
 
 ## Power Admin Main Menu
 
