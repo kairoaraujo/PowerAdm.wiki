@@ -4,7 +4,7 @@ Power Adm is a free (BSD License) and simple tool developed in Python to easily 
 
 ![PowerAdm ](http://kairo.freeshell.org/poweradm/poweradm.png)
 
-- [Screen Shots](https://github.com/kairoaraujo/PowerAdm/wiki/screenshots)
+- [Screenshots](https://github.com/kairoaraujo/PowerAdm/wiki/screenshots)
 - [Requirements](https://github.com/kairoaraujo/PowerAdm/wiki/requirements)
 - [Install](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL)
 - [License](https://github.com/kairoaraujo/PowerAdm/blob/master/LICENSE)
