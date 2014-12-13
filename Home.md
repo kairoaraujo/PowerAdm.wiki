@@ -2,7 +2,7 @@ Welcome to Power Adm wiki!
 
 Power Adm is a free (BSD License) and simple tool developed in Python to easily and quickly create an LPAR with their standards and also it will be able to deploy AIX Operating System in the future.
 
-![PowerAdm](http://kairo.freeshell.org/poweradm/poweradm.png)
+![PowerAdm ](http://kairo.freeshell.org/poweradm/poweradm.png)
 
 - [Screen Shots](https://github.com/kairoaraujo/PowerAdm/wiki/screenshots)
 - [Requirements](https://github.com/kairoaraujo/PowerAdm/wiki/requirements)
