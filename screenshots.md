@@ -16,7 +16,7 @@ Select the options:
 ### LPAR Configuration (option 1)
 ![Main Menu](http://kairo.freeshell.org/poweradm/poweradm-main.png)
 
-Make ease LPAR configuration without maximum, minimum, calcuting etc. Peoples without expertise in HMC ou Power can do it. 
+Make easy LPAR configuration without maximum, minimum, calcuting etc. Peoples without expertise in HMC ou Power can do it too.
 
 Default calculations is configurable on [config.py](https://github.com/kairoaraujo/PowerAdm/blob/master/poweradm/config.py) and pre configuration to Deploy OS using NIM Server.
 ![LPAR Configuration](http://kairo.freeshell.org/poweradm/poweradm-lparconf.png)
