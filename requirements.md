@@ -7,7 +7,7 @@ There are no guarantees of the author. Use at your own risk. Check the [License 
 
 ## Infrastructure
 
-You need a *nix with Python >= 2.6 <= 3
+You need a *nix (Linux or Unix) with Python >= 2.6 <= 3
 
 To install check the [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
 
@@ -17,7 +17,7 @@ Works with HMC v7.
 
 HMC v8 Not tested yeat
 
-## Environment
+## Environment to create LPAR
 
 ### Maximum number of LPARs
 You need to determine the maximum number of LPAR in your environment. Try to determine a number for their memory and CPUs and the amount of frames.
@@ -105,6 +105,15 @@ on the LPAR use free IDs:
 - 33..39 free to manually use for virtual Fiber CHannel/HBA/NPIV
 
 It's great! :+1: 
+
+## Environment to Deploy OS Using a NIM Server
+
+### NIM Server
+
+You need an NIM Server configured and working.
+ 
+Need install SUDO on the NIM 
+Check install on [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
 
 ## More help
 
