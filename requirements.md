@@ -15,7 +15,7 @@ To install check the [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/mast
 
 Works with HMC v7.
 
-HMC v8 Not tested yeat
+HMC v8 not tested yeat
 
 ## Environment to create LPAR
 
@@ -92,9 +92,19 @@ Its configuration will look like in the VIO:
 - 332 to first virtual Fiber Channel (HBA) on Primary VIO
 - 432 to second virtual Fiber Channel (HBA) on Second VIO
 
-**TIPs:** 
+## Environment to Deploy OS Using a NIM Server
 
-I need more two virtual Fiber Channel, how to procced?
+### NIM Server
+
+You need an NIM Server configured and working.
+ 
+Need install SUDO on the NIM 
+
+Check install on [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
+
+## Tips
+
+- I need more two virtual Fiber Channel, how to procced?
 
 1. on the Primary VIO create manually 432
 2. on the Secound VIO create manually 332
@@ -105,15 +115,6 @@ on the LPAR use free IDs:
 - 33..39 free to manually use for virtual Fiber CHannel/HBA/NPIV
 
 It's great! :+1: 
-
-## Environment to Deploy OS Using a NIM Server
-
-### NIM Server
-
-You need an NIM Server configured and working.
- 
-Need install SUDO on the NIM 
-Check install on [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
 
 ## More help
 
