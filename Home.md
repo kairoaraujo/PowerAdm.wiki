@@ -14,7 +14,7 @@ Power Adm is a free (BSD License) and simple tool developed in Python to easily 
 
 - v0.7.1-beta
  
-   - Solved bug to change VLAN on final config.
+   - Solved bug to change VLAN final config deploy.
 
 - v0.7-beta
 
