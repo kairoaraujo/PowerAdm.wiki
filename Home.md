@@ -12,15 +12,19 @@ Power Adm is a free (BSD License) and simple tool developed in Python to easily 
 ### Last release
 
 
+- v0.7.1-beta
+ 
+   - Solved bug to change VLAN on final config.
+
 - v0.7-beta
 
-	- Added optional NPIV comments on npiv/[SYSTEM]-[VIO];
-	- Except to remove IP from reserved IPs;
-	- Added temporary VLAN and Virtual Switch to deploy OS. After deploy the Virtual Switch and VLAN is changed to default network lpar config;
-	- Change view design;
-	- Check if VLAN existes on Virtual Switches.
+  -  Added optional NPIV comments on npiv/[SYSTEM]-[VIO]
+  -  Except to remove IP from reserved IPs
+  -  Added temporary VLAN and Virtual Switch to deploy OS. After deploy the Virtual Switch and VLAN is changed to default network lpar config.
+  -  Change view design.
+  -  Check if VLAN existes on Virtual Switches
 
-[Download](https://github.com/kairoaraujo/PowerAdm/releases/tag/v0.7-beta)
+[Download](https://github.com/kairoaraujo/PowerAdm/releases/tag/v0.7.1-beta)
 
 ### Principal features
 
