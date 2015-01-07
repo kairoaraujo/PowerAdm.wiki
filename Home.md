@@ -11,6 +11,9 @@ Power Adm is a free (BSD License) and simple tool developed in Python to easily 
 
 ### Last release
 
+- v0.7.2-beta
+ 
+  - Bug #19 closed. Error using enable_nim_deploy = 'no'  in config file. [Thanks Chris J. reported by email]
 
 - v0.7.1-beta
  
@@ -24,7 +27,7 @@ Power Adm is a free (BSD License) and simple tool developed in Python to easily 
   -  Change view design.
   -  Check if VLAN existes on Virtual Switches
 
-[Download](https://github.com/kairoaraujo/PowerAdm/releases/tag/v0.7.1-beta)
+[Download](https://github.com/kairoaraujo/PowerAdm/releases/tag/v0.7.2-beta)
 
 ### Principal features
 
