@@ -64,7 +64,7 @@ Access the HMC and open Virtual Manu. You can access using the same session.
 
 ![Deploy OS](http://kairo.freeshell.org/poweradm/poweradm-deploy.png)
 
-### Clenup Deploy Operaton System configuration
+### Cleanup Deploy Operation System configuration
 
 Select executed deploys to remove and confirm. Remove all settings on the NIM Server.
 
