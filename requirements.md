@@ -3,7 +3,7 @@
 ## General
 
 ### First: 
-There are no guarantees of the author. Use at your own risk. Check the [License file](https://github.com/kairoaraujo/PowerAdm/blob/master/LICENSE).
+There is no guarantee from the author. Use at your own risk. Check the [License file](https://github.com/kairoaraujo/PowerAdm/blob/master/LICENSE).
 
 ## Infrastructure
 
@@ -22,27 +22,27 @@ HMC v8 not tested yeat
 ### Maximum number of LPARs
 You need to determine the maximum number of LPAR in your environment. Try to determine a number for their memory and CPUs and the amount of frames.
 
-For example in my environment determined 500. And I think this number is relatively large.
+For example in my environment I have about 500 LPARs which I think are relatively many.
 
 ### Maximum number of Virtual Adapter on VIOs Servers
-Configuration > Manager Profiles > Virtual Adapters check 'Maximum number of Virtual Adapters'
+Configuration > Manage Profiles > Virtual Adapters check 'Maximum number of Virtual Adapters'
 
 The rule:
 
-In his VIO require the Virtual Adapter Maximum Number is 3+ _"maximum number of LPARs"_ that you calculate the primary VIO and 4+ "maximum number of LPARs"_ that you calculate the secondary VIO.
+In the First VIO require the Virtual Adapter Maximum Number is 3+ _"maximum number of LPARs"_ that you have calculated for the primary VIO and 4+ "maximum number of LPARs"_ that you have calculated to the secondary VIO.
 
-Remember the _Maximum number of LPARs_ I determined as 500.
+Remember the _Maximum number of LPARs_ In the example is 500.
 
 Example
-- On my VIO primary is 3500 
-- On my VIO secundary is 4500
+- On my First VIO the Maximum number of Virtual Adapter is 3500 
+- On my Second VIO the Maximum number of Virtual Adapter is 4500
 
 ### Validate VIOs 'Adapter ID'
-On the VIOs Profile (Configuration > Manager Profiles > Virtual Adapters) check de largest Adapter ID.
+In the VIOs Profile (Configuration > Manager Profiles > Virtual Adapters) check de largest Adapter ID.
 
 **How the Virtual Adapters in VIO are created by the Power Adm:**
 
-The rule is:
+The rules are:
 - 1+'LPAR ID' to first virtual SCSI on Primary VIO
 - 2+'LPAR ID' to second virtual SCSI on Second VIO
 - 3+'LPAR ID' to first virtual Fiber Channel (HBA) on Primary VIO
@@ -66,11 +66,11 @@ In LPAR configuration is always this:
 - 33 to first virtual Fiber Channel/HBA/NPIV (if added)
 - 34 to second virtual Fiber CHannel/HBA/NPIV (if added)
 
-**!! It is important to understand this to know how to adjust your environment to support the PowerAdm !!**
+**!! It is important to understand this in order to know how to adjust your environment to support the PowerAdm !!**
 
-**You will need to manually create an LPAR with ID greater than its largest existing 'Adapter ID'.**
+**You will need to manually create a LPAR with ID greater than its largest existing 'Adapter ID'.**
 
-**If exist in my environment LPAR with this ID or largest must get the next.**
+**If exists in my environment a LPAR with this ID or largest must get the next one.**
 
 It is easier to understand with an example:
 
@@ -100,7 +100,7 @@ You need an NIM Server configured and working.
  
 Need install SUDO on the NIM 
 
-Check install on [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
+Check the install procedure on [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
 
 ## Tips
 
