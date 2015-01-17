@@ -2,6 +2,8 @@
 
 ## Power Admin Main Menu
 
+- VMware vCenter Orchestrator interface/workflow https://github.com/kairoaraujo/PowerAdm/wiki/vCO-for-PowerAdm
+
 Select one of the options:
 
 1. Creates a new LPAR configuration, this function generates a change/ticket to create or modify a LPAR configuration. The ticket will be processed later (option 2).
