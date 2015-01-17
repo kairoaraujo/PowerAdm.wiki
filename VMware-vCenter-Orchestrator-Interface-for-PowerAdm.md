@@ -47,7 +47,20 @@
 
 - Left clic on 'PowerAdm' folder and click on 'Import workflows..'
 
-- Left click on workflow PowerAdm and click on 'Edit'
+![Import](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-4.png)
+
+
+- Select PowerAdm.workflow
+
+![Select File](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-5.png)
+
+![PowerAdm.workflow](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-6.png)
+
+- Select workflow PowerAdm and click on 'Edit'
+
+![Select](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-7.png)
+
+![Edit](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-8.png)
 
 - In General, change the Attribute Values:
     - powerAdmAddres [IP address of your server with PowerAdm]
@@ -55,6 +68,14 @@
     - powerAdmPassword [Password PowerAdm user]
     - powerAdmPath [path installation]
 
+![Attributes](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-9.png)
+
 - Save and Close
 
+![Save and Close](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-10.png)
+
 - Continue Anyway (2x)
+
+![Anyway](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-11.png)
+
+![Finish](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-12.png)
