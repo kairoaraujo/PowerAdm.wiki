@@ -16,10 +16,9 @@ The request works fine with vCO Web Client, but the approval not (I'm investigat
 I'm working on NIM Deploy module to vCO too. Coming soon.
 
 ### Special Thanks!
-Bruno Costa - Some skype conference teaching me how to use the vCO Action and Workflow!
-
-Raphael Paiva - My another vCO support!
-Fernando Costa - Fixing my bad english!
+- Bruno Costa - Some skype conference teaching me how to use the vCO Action and Workflow!
+- Raphael Paiva - My another vCO support!
+- Fernando Costa - Fixing my bad english!
 
 ### Some screenshots 
 
