@@ -15,9 +15,15 @@
 
 ![Action](http://kairo.freeshell.org/poweradm/vCO/vCO-Action-1.png)
 
-- Create folder 'org.poweradm.basic'
+- Create new module (folder) 'org.poweradm.basic'
+
+![New Module](http://kairo.freeshell.org/poweradm/vCO/vCO-Action-2.png)
+
+![New Module](http://kairo.freeshell.org/poweradm/vCO/vCO-Action-3.png)
 
 - Left clic on new module (folder) 'org.poweradm.basic' and click on 'Import action...'.
+
+![Import](http://kairo.freeshell.org/poweradm/vCO/vCO-Action-4.png)
 
 - Select all actions in the vCO folder of PowerAdm package.
    - getVSW
@@ -25,9 +31,19 @@
    - getAddSSPDisk
    - getNPIV
 
+![Select](http://kairo.freeshell.org/poweradm/vCO/vCO-Action-5.png)
+
+![Import OK](http://kairo.freeshell.org/poweradm/vCO/vCO-Action-6.png)
+
 - Go to the 'Workflows' folder
 
+![Workflow](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-1.png)
+
 - Create on 'Custom' folder a new folder named 'PowerAdm'
+
+![Folder](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-2.png)
+
+![Folder](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-3.png)
 
 - Left clic on 'PowerAdm' folder and click on 'Import workflows..'
 
