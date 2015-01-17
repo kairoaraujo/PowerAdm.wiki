@@ -1,5 +1,50 @@
 # VMware vCenter Orchestrator Interface for PowerAdm
 
+## Information
+
+VMWare vCenter Orchestrator (vCO) is an workflow for Logical Partition (LPAR) request and creation using vCenter Orchestrator.
+
+It's easy to install, importing the Action and Workflow (view instalation/configuration step by step below).
+
+This Workflow have tree steps:
+- LPAR request
+- LPAR config (approval)
+- Confirm Config (approval)
+
+The request works fine with vCO Web Client, but the approval not (I'm investigating with VMware Support)
+
+I'm working on NIM Deploy module to vCO too. Coming soon.
+
+### Special Thanks!
+Bruno Costa - Some skype conference teaching me how to use the vCO Action and Workflow!
+
+Raphael Paiva - My another vCO support!
+Fernando Costa - Fixing my bad english!
+
+### Some screenshots 
+
+**LPAR Request**
+
+![LPAR Request](http://kairo.freeshell.org/poweradm/vCO/vCO-request.png)
+
+**LPAR Config** (approval)
+
+Server Configuration
+
+![LPAR Request](http://kairo.freeshell.org/poweradm/vCO/vCO-config-approval.png)
+
+NIM Deploy
+
+![NIM](http://kairo.freeshell.org/poweradm/vCO/vCO-nim-cfg.png)
+
+Network Config
+
+![Network](http://kairo.freeshell.org/poweradm/vCO/vCO-net-cfg.png)
+
+**Confirm Config** (approval)
+
+![Config Approval](http://kairo.freeshell.org/poweradm/vCO/vCO-cfg-approval.png)
+
 ## Installation / Configuration
 **TIP**: The PowerAdm needs to work using ASCII/Text mode.
 
@@ -79,3 +124,10 @@
 ![Anyway](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-11.png)
 
 ![Finish](http://kairo.freeshell.org/poweradm/vCO/vCO-workflow-12.png)
+
+
+## How it works
+
+PowerAdm have an 'API' with necessaries commands (apimain.py). 
+
+The Actions and Workflow execute commands using the SSH.
