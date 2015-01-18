@@ -45,7 +45,7 @@ Network Config
 ![Config Approval](http://kairo.freeshell.org/poweradm/vCO/vCO-cfg-approval.png)
 
 ## Installation / Configuration
-**TIP**: The PowerAdm needs to work using ASCII/Text mode.
+**TIP**: The PowerAdm must be configured and running in text mode/ASCII.
 
 - Login on the VMware vCenter Orchestrator using the vCenter Orchestrator Client.
 
