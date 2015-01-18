@@ -20,7 +20,7 @@ HMC v8 not tested yeat
 ## Environment to create LPAR
 
 ### Maximum number of LPARs
-You need to determine the maximum number of LPAR in your environment. Try to determine a number for their memory and CPUs and the amount of frames.
+You need to determine the maximum number of LPAR in your environment. Try to determine a an amount of memory and CPUs and the number of frames.
 
 For example in my environment I have about 500 LPARs which I think are relatively many.
 
@@ -97,10 +97,8 @@ Its configuration will look like in the VIO:
 
 ### NIM Server
 
-You need an NIM Server configured and working.
+You need a configured and working NIM Server with SUDO installed.
  
-Need install SUDO on the NIM 
-
 Check the install procedure on [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/master/INSTALL) file.
 
 ## Using the VMWare vCenter Orchestrator to create LPAR
@@ -137,11 +135,11 @@ TIP: The PowerAdm must be configured and running in text mode/ASCII.
     - powerAdmPassword [Password PowerAdm user]
     - powerAdmPath [path installation]
 
-More informations visit https://github.com/kairoaraujo/PowerAdm/wiki/vCO-for-PowerAdm
+For more information visit https://github.com/kairoaraujo/PowerAdm/wiki/vCO-for-PowerAdm
 
 ## Tips
 
-- I need more two virtual Fiber Channel, how to procced?
+- I need two more virtual Fiber Channel, how to procced?
 
 1. on the Primary VIO create manually 432
 2. on the Secound VIO create manually 332
@@ -153,6 +151,6 @@ on the LPAR use free IDs:
 
 It's great! :+1: 
 
-## More help
+## Need help ?
 
 send me email: kairo [@] kairo . eti . br
