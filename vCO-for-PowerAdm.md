@@ -4,16 +4,16 @@
 
 VMWare vCenter Orchestrator (vCO) is an workflow for Logical Partition (LPAR) request and creation using vCenter Orchestrator.
 
-It's easy to install, importing the Action and Workflow (view instalation/configuration step by step below).
+It is easy to install, importing the Action and Workflow (view instalation/configuration steps below).
 
-This Workflow have tree steps:
+The Workflow has tree steps:
 - LPAR request
 - LPAR config (approval)
 - Confirm Config (approval)
 
-The request works fine with vCO Web Client, but the approval not (I'm investigating with VMware Support)
+The request works fine with vCO Web Client, but the approval not (I am investigating why with the VMware Support)
 
-I'm working on NIM Deploy module to vCO too. Coming soon.
+I am also working on NIM Deploy module to vCO. Coming soon.
 
 ### Special Thanks!
 - Bruno Costa - Some skype conference teaching me how to use the vCO Action and Workflow!
