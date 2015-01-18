@@ -105,7 +105,7 @@ Check the install procedure on [INSTALL](https://github.com/kairoaraujo/PowerAdm
 
 ## Using the VMWare vCenter Orchestrator to create LPAR
 
-TIP: The PowerAdm needs to work using ASCII/Text mode.
+TIP: The PowerAdm must be configured and running in text mode/ASCII.
 
 1. Login on the VMware vCenter Orchestrator using the vCenter Orchestrator Client
 
