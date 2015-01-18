@@ -127,6 +127,6 @@ Network Config
 
 ## How it works
 
-PowerAdm have an 'API' with necessaries commands (apimain.py). 
+PowerAdm has an 'API' with the necessary commands (apimain.py). 
 
 The Actions and Workflow execute commands using the SSH.
