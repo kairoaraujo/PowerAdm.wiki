@@ -53,7 +53,7 @@ grep virtual_eth poweradm/changes_executed/[TICKET/CHANGE]_MMDDYY_HHMMSS.sh
 ```
 
 Example:
-On my enviorement the VLAN of deploy is 700 of Virtual Switch VSW-DATA-01
+On my environment the VLAN of deploy is 700 of Virtual Switch VSW-DATA-01
 
 ```
 [poweradm@lnxsrv01 PowerAdm]$ grep virtual_eth poweradm/changes_executed/TICKET232_01282015-162734.sh
