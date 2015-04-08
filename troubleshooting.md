@@ -54,7 +54,7 @@ This functions helps with important output about SEA (using lsseas*) and NPIV fr
 
 ### NPIV
 
-![](http://kairo.freeshell.org/poweradm/tb/tb-env-npiv-1.png)
+![](http://kairo.freeshell.org/poweradm/tb/tb-env-npiv.png)
 
 ![](http://kairo.freeshell.org/poweradm/tb/tb-env-npiv-2.png)
 
