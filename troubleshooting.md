@@ -12,8 +12,6 @@ This functions helps with important output about SEA (using lsseas*) and NPIV fr
 
 ## LPAR Troubleshooting 
 
-![](http://kairo.freeshell.org/poweradm/tb/tb-main-menu.png)
-
 ### LPAR by ID
 
 ![](http://kairo.freeshell.org/poweradm/tb/tb-lpar-menu-id.png)
