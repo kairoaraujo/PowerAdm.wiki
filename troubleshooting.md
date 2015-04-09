@@ -34,7 +34,7 @@ This functions helps with important output about SEA (using lsseas*) and NPIV fr
 
 ### LPAR Networking (using lsseas)
 
-![](http://kairo.freeshell.org/poweradm/tb/tb-lpar-net.png)
+![](http://kairo.freeshell.org/poweradm/tb/tb-lpar-net-1.png)
 
 ## Environment Troubleshooting
 
