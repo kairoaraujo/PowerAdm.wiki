@@ -13,9 +13,7 @@ To install check the [INSTALL](https://github.com/kairoaraujo/PowerAdm/blob/mast
 
 ## HMC
 
-Works with HMC v7.
-
-HMC v8 not tested yeat
+Works with HMC 7 and HMC 8
 
 ## Environment to create LPAR
 
